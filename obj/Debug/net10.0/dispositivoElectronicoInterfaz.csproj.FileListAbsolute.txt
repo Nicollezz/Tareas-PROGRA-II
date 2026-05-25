@@ -1,0 +1,15 @@
+C:\Users\andre\dispositivoElectronicoInterfaz\bin\Debug\net10.0\dispositivoElectronicoInterfaz.exe
+C:\Users\andre\dispositivoElectronicoInterfaz\bin\Debug\net10.0\dispositivoElectronicoInterfaz.deps.json
+C:\Users\andre\dispositivoElectronicoInterfaz\bin\Debug\net10.0\dispositivoElectronicoInterfaz.runtimeconfig.json
+C:\Users\andre\dispositivoElectronicoInterfaz\bin\Debug\net10.0\dispositivoElectronicoInterfaz.dll
+C:\Users\andre\dispositivoElectronicoInterfaz\bin\Debug\net10.0\dispositivoElectronicoInterfaz.pdb
+C:\Users\andre\dispositivoElectronicoInterfaz\obj\Debug\net10.0\dispositivoElectronicoInterfaz.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\andre\dispositivoElectronicoInterfaz\obj\Debug\net10.0\dispositivoElectronicoInterfaz.AssemblyInfoInputs.cache
+C:\Users\andre\dispositivoElectronicoInterfaz\obj\Debug\net10.0\dispositivoElectronicoInterfaz.AssemblyInfo.cs
+C:\Users\andre\dispositivoElectronicoInterfaz\obj\Debug\net10.0\dispositivoElectronicoInterfaz.csproj.CoreCompileInputs.cache
+C:\Users\andre\dispositivoElectronicoInterfaz\obj\Debug\net10.0\dispositivoElectronicoInterfaz.sourcelink.json
+C:\Users\andre\dispositivoElectronicoInterfaz\obj\Debug\net10.0\dispositivoElectronicoInterfaz.dll
+C:\Users\andre\dispositivoElectronicoInterfaz\obj\Debug\net10.0\refint\dispositivoElectronicoInterfaz.dll
+C:\Users\andre\dispositivoElectronicoInterfaz\obj\Debug\net10.0\dispositivoElectronicoInterfaz.pdb
+C:\Users\andre\dispositivoElectronicoInterfaz\obj\Debug\net10.0\dispositivoElectronicoInterfaz.genruntimeconfig.cache
+C:\Users\andre\dispositivoElectronicoInterfaz\obj\Debug\net10.0\ref\dispositivoElectronicoInterfaz.dll
