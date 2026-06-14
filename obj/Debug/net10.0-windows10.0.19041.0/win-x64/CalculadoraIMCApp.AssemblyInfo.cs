@@ -17,7 +17,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("CalculadoraIMCApp")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0+9dd0efef99cfa667d640ce493b62696755ba8a91")]
 [assembly: System.Reflection.AssemblyProductAttribute("CalculadoraIMCApp")]
 [assembly: System.Reflection.AssemblyTitleAttribute("CalculadoraIMCApp")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
