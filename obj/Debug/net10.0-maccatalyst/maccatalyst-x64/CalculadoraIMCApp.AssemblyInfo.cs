@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("CalculadoraIMCApp")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0+ec366323aaeda062ac70a2eec5b77e764a656f9d")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0+b526c5821b416095466f1b3dd8175e107c3183c1")]
 [assembly: System.Reflection.AssemblyProductAttribute("CalculadoraIMCApp")]
 [assembly: System.Reflection.AssemblyTitleAttribute("CalculadoraIMCApp")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
