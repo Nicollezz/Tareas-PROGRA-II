@@ -1,0 +1,27 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             xmlns:vm="clr-namespace:ProveedoresApps.ViewModels"
+             x:Class="ProveedoresApps.MainPage"
+            Title="Ingresar datos">
+
+    <ContentPage.BindingContext>
+        <vm:ProveedorViewModel />
+    </ContentPage.BindingContext>
+
+    <VerticalStackLayout Padding="30" Spacing="10">
+        <Entry Placeholder="Ingresa nombre proveedor" Text="{Binding Nombre}" />
+        <Entry Placeholder="Ingresa el RTN" Text="{Binding Rtn}" />
+        
+        <Button Text="Agregar" 
+                Command="{Binding AgregarCommand}" />
+
+        <CollectionView ItemsSource="{Binding Proveedores}">
+            <CollectionView.ItemTemplate>
+                <DataTemplate>
+                    <Label Text="{Binding Nombre}" Padding="10"/>
+                </DataTemplate>
+            </CollectionView.ItemTemplate>
+        </CollectionView>
+    </VerticalStackLayout>
+</ContentPage>
