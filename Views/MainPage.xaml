@@ -1,0 +1,17 @@
+﻿<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             xmlns:vm="clr-namespace:AreaRectanguloApp.ViewModels"
+             x:Class="AreaRectanguloApp.Views.MainPage">
+    
+    <VerticalStackLayout Padding="30" Spacing="20">
+        <Label Text="Calculadora de Área" FontSize="28" HorizontalOptions="Center"/>
+        
+        <Entry Text="{Binding Base}" Placeholder="Ingresa la Base (cm)" Keyboard="Numeric" />
+        <Entry Text="{Binding Altura}" Placeholder="Ingresa la Altura (cm)" Keyboard="Numeric" />
+        
+        <Button Text="Resultado" Command="{Binding CalcularCommand}" />
+        
+        <Label Text="{Binding Resultado, StringFormat='Área Total: {0} cm²'}" 
+               FontSize="24" HorizontalOptions="Center" FontAttributes="Bold"/>
+    </VerticalStackLayout>
+</ContentPage>
